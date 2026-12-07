@@ -1,0 +1,2 @@
+1.0.0 2026-12-07
+  - Initial BIDS-EMG 24-bit BDF conversion of continuous 8-channel 1,926 Hz Delsys Trigno forearm sEMG across all 11 participants and all 13 unique experimental blocks from Zenodo 10393194 (v1.0.1).

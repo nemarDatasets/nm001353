@@ -1,0 +1,11 @@
+{
+  "species": {
+    "Description": "Binomial species name of participant"
+  },
+  "handedness": {
+    "Description": "Self-reported dominant hand (all 11 participants right-handed per Section 2.1)",
+    "Levels": {
+      "R": "Right-handed"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "reference": {
+    "Description": "Bipolar surface electrode reference within each Delsys Trigno sensor"
+  },
+  "target_muscle": {
+    "Description": "Target anatomical region covered by circumferential forearm array"
+  }
+}

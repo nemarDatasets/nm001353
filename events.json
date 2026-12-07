@@ -1,0 +1,53 @@
+{
+  "onset": {
+    "Description": "State onset relative to start of continuous recording",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Contiguous state duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "trial_type": {
+    "Description": "Ground-truth gesture label (direction x modifier) measured from Logitech Extreme 3D Pro joystick pitch/yaw axes and trigger/thumb buttons",
+    "Levels": {
+      "down": "Single direction gesture: wrist ulnar deviation / joystick push (Down, NoModifier)",
+      "down_pinch": "Combination gesture: simultaneous wrist ulnar deviation + index finger pinch (Down, Pinch)",
+      "down_thumb": "Combination gesture: simultaneous wrist ulnar deviation + thumb button press (Down, Thumb)",
+      "left": "Single direction gesture: wrist flexion / joystick yaw left (Left, NoModifier)",
+      "left_pinch": "Combination gesture: simultaneous wrist flexion + index finger pinch (Left, Pinch)",
+      "left_thumb": "Combination gesture: simultaneous wrist flexion + thumb button press (Left, Thumb)",
+      "pinch": "Single modifier gesture: index finger flexion / joystick trigger button (NoDirection, Pinch)",
+      "rest": "Resting hand posture on joystick (NoDirection, NoModifier)",
+      "right": "Single direction gesture: wrist extension / joystick yaw right (Right, NoModifier)",
+      "right_pinch": "Combination gesture: simultaneous wrist extension + index finger pinch (Right, Pinch)",
+      "right_thumb": "Combination gesture: simultaneous wrist extension + thumb button press (Right, Thumb)",
+      "thumb": "Single modifier gesture: thumb adduction / joystick side thumb button (NoDirection, Thumb)",
+      "up": "Single direction gesture: wrist radial deviation / joystick pull (Up, NoModifier)",
+      "up_pinch": "Combination gesture: simultaneous wrist radial deviation + index finger pinch (Up, Pinch)",
+      "up_thumb": "Combination gesture: simultaneous wrist radial deviation + thumb button press (Up, Thumb)"
+    },
+    "LongName": "Event category"
+  },
+  "visual_prompt": {
+    "Description": "Simultaneous target gesture prompt displayed on the participant UI",
+    "Levels": {
+      "down": "Single direction gesture: wrist ulnar deviation / joystick push (Down, NoModifier)",
+      "down_pinch": "Combination gesture: simultaneous wrist ulnar deviation + index finger pinch (Down, Pinch)",
+      "down_thumb": "Combination gesture: simultaneous wrist ulnar deviation + thumb button press (Down, Thumb)",
+      "left": "Single direction gesture: wrist flexion / joystick yaw left (Left, NoModifier)",
+      "left_pinch": "Combination gesture: simultaneous wrist flexion + index finger pinch (Left, Pinch)",
+      "left_thumb": "Combination gesture: simultaneous wrist flexion + thumb button press (Left, Thumb)",
+      "pinch": "Single modifier gesture: index finger flexion / joystick trigger button (NoDirection, Pinch)",
+      "rest": "Resting hand posture on joystick (NoDirection, NoModifier)",
+      "right": "Single direction gesture: wrist extension / joystick yaw right (Right, NoModifier)",
+      "right_pinch": "Combination gesture: simultaneous wrist extension + index finger pinch (Right, Pinch)",
+      "right_thumb": "Combination gesture: simultaneous wrist extension + thumb button press (Right, Thumb)",
+      "thumb": "Single modifier gesture: thumb adduction / joystick side thumb button (NoDirection, Thumb)",
+      "up": "Single direction gesture: wrist radial deviation / joystick pull (Up, NoModifier)",
+      "up_pinch": "Combination gesture: simultaneous wrist radial deviation + index finger pinch (Up, Pinch)",
+      "up_thumb": "Combination gesture: simultaneous wrist radial deviation + thumb button press (Up, Thumb)"
+    }
+  }
+}

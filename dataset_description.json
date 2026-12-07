@@ -1,0 +1,40 @@
+{
+  "Name": "EMG from Combination Gestures with Ground-truth Joystick Labels",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Niklas Smedemark-Margulies",
+    "Yunus Bicer",
+    "Elifnur Sunger",
+    "Stephanie Naufel",
+    "Tales Imbiriba",
+    "Eugene Tunik",
+    "Deniz Erdogmus",
+    "Mathew Yarossi"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "All protocols were conducted in conformance with the Declaration of Helsinki and were approved by the Institutional Review Board of Northeastern University (IRB number 15-10-22) All subjects providing informed written consent before participating."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.48550/arXiv.2309.12217",
+    "https://arxiv.org/abs/2309.12217",
+    "https://github.com/neu-spiral/multi-label-emg/"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/10393194",
+      "DOI": "10.5281/zenodo.10393194",
+      "Version": "1.0.1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

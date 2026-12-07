@@ -1,0 +1,29 @@
+{
+  "TaskName": "holdpulse",
+  "Manufacturer": "Delsys",
+  "PowerLineFrequency": 60.0,
+  "SamplingFrequency": 1926.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 346.0,
+  "RecordingType": "continuous",
+  "EMGReference": "bipolar",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Eight Delsys Trigno 99.99% Ag bipolar sEMG sensors positioned equidistantly around the right forearm circumference at a four-finger-width distance from the ulnar styloid, starting mid-line on the dorsal aspect between the ulnar and radial styloid (EMG01) and continuing toward the thumb (EMG02-EMG08).",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 8,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Hold-Pulse combination gesture block 3 with real-time pre-trained classifier feedback (28 trials covering held+pulsed direction/modifier combinations and single-component controls). (source block HoldPulse3_WithFeedBack)",
+  "ManufacturersModelName": "Trigno Wireless sEMG System (99.99% Ag electrodes, >80 dB CMRR, 1926 Hz, 26-sample streaming packet reconstruction)",
+  "InstitutionName": "Northeastern University",
+  "HardwareFilters": {
+    "BandpassFilter": {
+      "LowCutoffHz": 20.0,
+      "HighCutoffHz": 450.0,
+      "Description": "Built-in Delsys Trigno hardware 20-450 Hz bandpass filter"
+    }
+  }
+}
