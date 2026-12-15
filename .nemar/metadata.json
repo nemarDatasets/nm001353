@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EMG from Combination Gestures with Ground-truth Joystick Labels",
+  "description": "This dataset contains continuous 8-channel surface electromyography (EMG) recorded from the right forearm of 11 healthy right-handed participants. Recordings were made while participants performed combination hand gestures, with ground-truth joystick direction and modifier labels captured simultaneously. It covers calibration, simultaneous-pulse and hold-pulse blocks, with and without feedback, and is intended for multi-label EMG-based gesture recognition. The data are converted to BIDS-EMG from the original Zenodo release.",
+  "methods_description": "Surface EMG was recorded with eight Delsys Trigno wireless sensors placed equidistantly around the right forearm, sampled at 1,926 Hz with a 20-450 Hz hardware bandpass. Ground-truth labels came from a Logitech Extreme 3D Pro joystick (direction: Up, Down, Left, Right, NoDirection; modifier: Pinch, Thumb, NoModifier). Continuous waveforms were reconstructed exactly from overlapping sliding-window data in the source release, scaled to microvolts, and written as 24-bit BDF files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Niklas Smedemark-Margulies": {},
     "Yunus Bicer": {},
@@ -11,6 +16,28 @@
     "Deniz Erdogmus": {},
     "Mathew Yarossi": {}
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "gesture recognition"
+    },
+    {
+      "term": "multi-label classification"
+    },
+    {
+      "term": "joystick"
+    },
+    {
+      "term": "human-computer interface"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.10393194",
@@ -38,14 +65,11 @@
       "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "EMG from Combination Gestures with Ground-truth Joystick Labels",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "1.49 GB (145 files)"
   ],
@@ -54,31 +78,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Continuous 8-channel surface electromyography (EMG) recorded from the right forearm of 11 healthy right-handed participants while they performed combination hand gestures. Ground-truth Logitech joystick direction and modifier (pinch, thumb) labels were recorded simultaneously. The data cover calibration, simultaneous-pulse and hold-pulse tasks with and without feedback, and support multi-label EMG gesture recognition research. This BIDS-EMG conversion reconstructs continuous waveforms from the sliding-window upstream Zenodo release.",
-  "methods_description": "EMG was recorded with eight Delsys Trigno wireless sensors placed equidistantly around the right forearm, sampled at 1,926 Hz with a 20-450 Hz hardware bandpass. Joystick direction and modifier labels were recorded as ground truth. Continuous recordings were reconstructed bit-exactly from overlapping 26-sample packet windows, scaled to microvolts, and written as 24-bit BDF files.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "gesture recognition"
-    },
-    {
-      "term": "multi-label classification"
-    },
-    {
-      "term": "joystick"
-    },
-    {
-      "term": "human-computer interface"
-    }
-  ],
-  "source_hash": "c2553fd36d7409abb6437cac8c0aa0fbfee26b709c5c86a12ea7332417b4166d"
+  "source_hash": "561c41fb56f8ebdc8e12a89ec68021a314d0524823ca67123784ff7ec82e218d"
 }
